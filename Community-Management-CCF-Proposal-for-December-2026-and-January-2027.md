@@ -1,6 +1,6 @@
 # Community Management CCF Proposal for December 2026 & January 2027
 
-Send 54 billion QUBIC to wallet GRPVSOZLDBHDQDXRAXIAUCMQMBBCOMIFFMWUMZJGEDNYQNYSUUFHLNDCHODI to cover the remaining December 2026 salaries and to support Community Management during January 2027. The Qubic amount was calculated using a valuation of 250 USDT per billion.æ
+Send 54 billion QUBIC to wallet GRPVSOZLDBHDQDXRAXIAUCMQMBBCOMIFFMWUMZJGEDNYQNYSUUFHLNDCHODI to cover the remaining December 2026 salaries and to support Community Management during January 2027. The Qubic amount was calculated using a valuation of 250 USDT per billion.
 
 ### 🗳️ Available Options:
 
